@@ -1,0 +1,47 @@
+.ai-copilot-launch{position:fixed;right:24px;bottom:24px;z-index:40;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 16px;background:#5b55d6;color:#fff;box-shadow:0 12px 32px rgba(35,32,90,.28);cursor:pointer}
+.ai-copilot{position:fixed;right:24px;bottom:24px;z-index:40;width:min(430px,calc(100vw - 32px));height:min(680px,calc(100vh - 48px));display:flex;flex-direction:column;background:#fff;border:1px solid #e4e5ec;border-radius:18px;box-shadow:0 20px 60px rgba(24,25,45,.25);overflow:hidden}
+.ai-copilot-header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #ececf2}
+.ai-copilot-header>div{display:flex;align-items:center;gap:8px}
+.ai-demo-banner{background:#fff7d6;color:#745c00;font-size:.78rem;padding:8px 16px}
+.ai-project-select{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;padding:10px 16px;font-size:.78rem;font-weight:700;border-bottom:1px solid #f0f0f5}
+.ai-project-select select{min-width:0;border:1px solid #d9dae3;border-radius:8px;padding:8px;background:#fff}
+.ai-scroll{min-height:0;flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;padding:12px 16px 16px}
+.ai-empty{color:#77798a;font-size:.88rem;margin:8px 0}
+.ai-message{max-width:92%;margin:8px 0;padding:10px 12px;border-radius:12px;font-size:.88rem;line-height:1.45}
+.ai-message small{display:block;color:#7b6500;margin-bottom:4px}
+.ai-message-user{margin-left:auto;background:#ecebff}
+.ai-message-assistant{background:#f4f5f8}
+.ai-response-text p{margin:0 0 8px}.ai-response-text p:last-child{margin-bottom:0}
+.ai-facts{display:grid;gap:3px;margin:10px 0;padding:9px 11px;border:1px solid #e4e5ec;border-radius:10px;background:#fafafe;font-size:.78rem}
+.ai-facts span{color:#77798a}
+.ai-suggestions{display:grid;gap:8px;margin-top:12px}
+.ai-suggestions-heading{display:flex;align-items:center;justify-content:space-between}
+.ai-suggestions-heading span{color:#745c00;font-size:.72rem}
+.ai-suggestion-card{border:1px solid #dedfe8;border-radius:12px;background:#fff;overflow:hidden}
+.ai-suggestion-card summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;cursor:pointer}
+.ai-suggestion-card summary::-webkit-details-marker{display:none}
+.ai-suggestion-card summary>span{display:grid;gap:4px}
+.ai-suggestion-card[open] summary svg{transform:rotate(180deg)}
+.ai-priority{width:max-content;border-radius:999px;padding:2px 7px;background:#ececf5;text-transform:capitalize;font-size:.68rem;color:#55566a}
+.ai-priority-high,.ai-priority-urgent{background:#ffe8e5;color:#9d342b}
+.ai-suggestion-preview{display:grid;gap:8px;padding:0 12px 12px;border-top:1px solid #f0f0f5}
+.ai-suggestion-preview p{margin:10px 0 2px;color:#55566a;font-size:.82rem}
+.ai-suggestion-preview ul{margin:4px 0 0;padding-left:18px;font-size:.8rem}
+.ai-suggestion-preview .button{justify-self:start;margin-top:3px}
+.ai-readonly{color:#77798a}
+.ai-confirm{display:grid;gap:8px;margin-top:12px;padding:12px;border:1px solid #dddde8;border-radius:12px;background:#fafafe}
+.ai-confirm label{display:grid;gap:4px;font-size:.78rem;font-weight:700}
+.ai-confirm input,.ai-confirm textarea,.ai-confirm select{border:1px solid #d9dae3;border-radius:8px;padding:8px;font:inherit}
+.ai-confirm textarea{min-height:64px;resize:vertical}
+.ai-confirm>div{display:flex;justify-content:flex-end;gap:8px}
+.ai-error{color:#a12b2b;background:#fff0f0;padding:8px;border-radius:8px;margin-top:10px;font-size:.82rem}
+.ai-composer{flex:none;background:#fff;border-top:1px solid #ececf2;padding:8px 16px 12px}
+.ai-suggest-button{display:flex;align-items:center;gap:6px;border:0;background:transparent;color:#5048bd;cursor:pointer;padding:4px 0 8px}
+.ai-compose{display:flex;gap:8px}
+.ai-compose input{flex:1;min-width:0;border:1px solid #d9dae3;border-radius:999px;padding:9px 12px}
+.ai-compose button{flex:none;border:0;border-radius:50%;width:38px;height:38px;background:#5b55d6;color:#fff;display:grid;place-items:center}
+@media(max-width:600px){
+  .ai-copilot-launch span{display:none}.ai-copilot-launch{right:16px;bottom:16px;padding:13px}
+  .ai-copilot{right:0;bottom:0;width:100%;height:100dvh;max-height:none;border-radius:0}
+  .ai-project-select{grid-template-columns:1fr}
+}

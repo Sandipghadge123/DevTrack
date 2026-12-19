@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+dist/
+build/
+coverage/
+server/private-storage/
+.env*
+!.env.example
+npm-debug.log*
+
+*.backup.txt

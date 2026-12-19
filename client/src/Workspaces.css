@@ -1,0 +1,313 @@
+
+/* =========================================
+   DEVTRACK 3.0 - WORKSPACE MANAGEMENT
+   Scoped styles: Workspace page only
+========================================= */
+
+.workspace-page {
+  --ws-primary: #4f46e5;
+  --ws-primary-hover: #4338ca;
+  --ws-border: #e2e8f0;
+  --ws-text: #172033;
+  --ws-muted: #64748b;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  padding-bottom: 40px;
+  color: var(--ws-text);
+}
+
+/* Page toolbar */
+
+.workspace-page .workspace-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.workspace-page .workspace-toolbar h2,
+.workspace-page .workspace-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.workspace-page .workspace-toolbar h2 {
+  font-size: 22px;
+}
+
+.workspace-page .workspace-section h3 {
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.workspace-page .workspace-section h4 {
+  margin: 24px 0 12px;
+  font-size: 14px;
+}
+
+/* Workspace cards */
+
+.workspace-page .workspace-section {
+  width: 100%;
+  min-width: 0;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid var(--ws-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.035);
+}
+
+.workspace-page .workspace-section p {
+  margin: 8px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ws-muted);
+}
+
+/* Forms */
+
+.workspace-page .workspace-section form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.workspace-page .workspace-section input,
+.workspace-page .workspace-section select {
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--ws-border);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--ws-text);
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.workspace-page .workspace-section form input {
+  flex: 1 1 220px;
+}
+
+.workspace-page .workspace-section input:focus,
+.workspace-page .workspace-section select:focus {
+  outline: none;
+  border-color: var(--ws-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Buttons */
+
+.workspace-page button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 15px;
+  border: 1px solid var(--ws-border);
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #334155;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.workspace-page button:hover:not(:disabled) {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.workspace-page button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.workspace-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.workspace-page .workspace-section form button {
+  background: var(--ws-primary);
+  border-color: var(--ws-primary);
+  color: #ffffff;
+}
+
+.workspace-page .workspace-section form button:hover:not(:disabled) {
+  background: var(--ws-primary-hover);
+  border-color: var(--ws-primary-hover);
+}
+
+/* Workspace selection */
+
+.workspace-page .workspace-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.workspace-page .workspace-selector button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.workspace-page .workspace-selector .workspace-selected {
+  background: #eef2ff;
+  color: #4338ca;
+  border-color: #818cf8;
+}
+
+/* Team members */
+
+.workspace-page .workspace-members {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workspace-page .workspace-member {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+  padding: 16px;
+  background: #fbfcfe;
+  border: 1px solid #edf1f5;
+  border-radius: 12px;
+}
+
+.workspace-page .workspace-member > div {
+  min-width: 0;
+}
+
+.workspace-page .workspace-member strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.workspace-page .workspace-member p {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.workspace-page .workspace-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.workspace-page .workspace-member select {
+  min-width: 115px;
+}
+
+/* Success and error messages */
+
+.workspace-page .workspace-notice,
+.workspace-page .workspace-error {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.workspace-page .workspace-notice {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.workspace-page .workspace-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* Invitation token */
+
+.workspace-page .workspace-token {
+  min-width: 0;
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #c7d2fe;
+  border-radius: 12px;
+  background: #f8faff;
+}
+
+.workspace-page .workspace-token code {
+  display: block;
+  max-width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #312e81;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .workspace-page {
+    gap: 16px;
+  }
+
+  .workspace-page .workspace-section {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .workspace-page .workspace-section form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workspace-page .workspace-section form input,
+  .workspace-page .workspace-section form select,
+  .workspace-page .workspace-section form button {
+    width: 100%;
+    flex: none;
+  }
+
+  .workspace-page .workspace-member {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workspace-page .workspace-actions {
+    justify-content: flex-start;
+  }
+
+  .workspace-page .workspace-toolbar h2 {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace-page button,
+  .workspace-page input,
+  .workspace-page select {
+    transition: none;
+  }
+}

@@ -384,30 +384,105 @@ A passing unit/mock suite should not be presented as proof of real AWS connectiv
 - Production deployments should review CORS, TLS, secret management, IAM permissions, logs and dependency security.
 - Real MongoDB data and AWS resources should not be modified or deleted for local testing.
 
-## Screenshots
+## Application Screenshots
 
-Add recruiter-friendly screenshots after local verification.
+The following screenshots show the implemented application interface. The AI Copilot examples represent demo/mock responses, not live Amazon Bedrock inference.
 
-### Dashboard
+> **Personal information notice:** Several screenshots show application profile/sidebar information and team email addresses. Before public publishing, review and redact visible names, email addresses and other identifying details—especially in the workspace member/invitation views. In the reviewed files, [workspaces1.png](docs/screenshots/workspaces1.png) and [workspaces2.png](docs/screenshots/workspaces2.png) visibly include team member and invitation email addresses, and many application screenshots visibly include the signed-in profile area.
 
-> Screenshot placeholder: `docs/screenshots/dashboard.png`
+### Workspace Overview
 
-### Projects and Workspaces
+![DevTrack workspace overview](docs/screenshots/overview.png)
 
-> Screenshot placeholder: `docs/screenshots/projects-workspaces.png`
+*Workspace overview highlighting project, task, completion and overdue metrics.*
+
+![DevTrack overview dashboard](docs/screenshots/overview1.png)
+
+*Additional workspace overview view showing dashboard content and navigation.*
+
+![DevTrack overview analytics](docs/screenshots/overview2.png)
+
+*Workspace overview state showing project and task activity information.*
+
+![DevTrack overview details](docs/screenshots/overview3.png)
+
+*Additional overview presentation of workspace performance information.*
+
+### Projects
+
+![DevTrack projects page](docs/screenshots/projects.png)
+
+*Projects page displaying project cards, status information and project actions.*
+
+![DevTrack workspace projects](docs/screenshots/projects1.png)
+
+*Workspace-scoped project view with workspace selection and project filtering.*
+
+### Team Workspaces
+
+![DevTrack team workspaces](docs/screenshots/workspaces.png)
+
+*Team workspace management interface for workspace selection and workspace details.*
+
+![DevTrack workspace members](docs/screenshots/workspaces1.png)
+
+*Workspace member management with role assignment and team invitation controls.*
+
+![DevTrack workspace invitations](docs/screenshots/workspaces2.png)
+
+*Workspace invitation management interface showing invitation and account-status information.*
 
 ### Task Management
 
-> Screenshot placeholder: `docs/screenshots/tasks.png`
+![DevTrack task board](docs/screenshots/Task-board.png)
 
-### Calendar and Timeline
+*Kanban task board organized into To Do, In Progress and Done columns.*
 
-> Screenshot placeholder: `docs/screenshots/calendar-timeline.png`
+![DevTrack task board view](docs/screenshots/task-board1.png)
+
+*Additional task board view showing project-specific task organization.*
+
+![DevTrack task management view](docs/screenshots/task-board2.png)
+
+*Task management interface showing task details and status/priority controls.*
+
+![DevTrack task board detail](docs/screenshots/task-board3.png)
+
+*Additional task board state with task metadata and workflow actions.*
+
+![DevTrack task board state](docs/screenshots/task-board4.png)
+
+*Additional task board presentation for project task tracking.*
+
+### Calendar
+
+![DevTrack calendar](docs/screenshots/calendar.png)
+
+*Monthly calendar view for reviewing due tasks across projects.*
+
+![DevTrack calendar view](docs/screenshots/calendar1.png)
+
+*Additional calendar presentation showing scheduled task information.*
+
+### Timeline
+
+![DevTrack project timeline](docs/screenshots/Timeline.png)
+
+*Timeline/Gantt-style view for project dates, milestones and task schedules.*
+
+![DevTrack timeline detail](docs/screenshots/Timeline1.png)
+
+*Additional timeline view showing project schedule and task timeline content.*
+
+![DevTrack timeline state](docs/screenshots/Timeline2.png)
+
+*Additional timeline presentation for project planning and milestone tracking.*
 
 ### AI Copilot
 
-> Screenshot placeholder: `docs/screenshots/ai-copilot.png`  
-> For mock/demo captures, clearly show that the AI responses are simulated.
+![DevTrack AI Copilot in demo mode](docs/screenshots/ai-copilot.png)
+
+*AI Copilot interface in demo/mock mode, showing project-aware suggested-task workflow and explicit task creation confirmation. This screenshot does not demonstrate live Amazon Bedrock inference.*
 
 ## Submission and Git Safety
 

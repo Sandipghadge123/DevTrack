@@ -6,6 +6,7 @@ This repository is structured for local development and internship/work portfoli
 
 ## Table of Contents
 
+- [Code0 Product Management Assessment](#code0-product-management-assessment)
 - [Key Features](#key-features)
 - [Technology Stack](#technology-stack)
 - [Architecture](#architecture)
@@ -20,6 +21,21 @@ This repository is structured for local development and internship/work portfoli
 - [Security Considerations](#security-considerations)
 - [Screenshots](#screenshots)
 - [Submission and Git Safety](#submission-and-git-safety)
+
+## Code0 Product Management Assessment
+
+This repository includes a Code0 Product Management Intern assessment for Frigga Cloud based on exploring and developing DevTrack. The assessment examines the Code0 developer experience, identifies product improvement opportunities, and proposes features for codebase understanding, development workflows, and product usability. Observations and proposed improvements are documented separately in the assessment materials.
+
+| Document | Description |
+| --- | --- |
+| [Assessment Index](docs/code0-assessment/ASSESSMENT_INDEX.md) | Overview and navigation for the complete assessment. |
+| [Product Experience Report](docs/code0-assessment/product-experience.md) | Evaluation of Code0 usage and developer experience. |
+| [Improvement Opportunities](docs/code0-assessment/improvement-opportunities.md) | Prioritized product improvement opportunities. |
+| [Feature Proposal 1](docs/code0-assessment/proposal-1.md) | Detailed product improvement proposal. |
+| [Feature Proposal 2](docs/code0-assessment/proposal-2.md) | Detailed product improvement proposal. |
+| [Feature Proposal 3](docs/code0-assessment/proposal-3.md) | Detailed product improvement proposal. |
+| [Product Requirements Document](docs/code0-assessment/prd-context-confidence.md) | PRD covering the proposed context and confidence experience. |
+| [Code0 Usage Reflections](docs/code0-assessment/code0-usage-reflection.md) | Practical usage examples, observed issues, and validation notes. |
 
 ## Key Features
 

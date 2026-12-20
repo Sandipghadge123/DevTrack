@@ -6,7 +6,7 @@ This repository is structured for local development and internship/work portfoli
 
 ## Table of Contents
 
-- [Code0 Product Management Assessment](#code0-product-management-assessment)
+- [Code0 Software Developer Intern](#code0-product-management-assessment)
 - [Key Features](#key-features)
 - [Technology Stack](#technology-stack)
 - [Architecture](#architecture)
@@ -22,9 +22,21 @@ This repository is structured for local development and internship/work portfoli
 - [Screenshots](#screenshots)
 - [Submission and Git Safety](#submission-and-git-safety)
 
-## Code0 Product Management Assessment
+## Code0 Software Developer Intern
 
-This repository includes a Code0 Product Management Intern assessment for Frigga Cloud based on exploring and developing DevTrack. The assessment examines the Code0 developer experience, identifies product improvement opportunities, and proposes features for codebase understanding, development workflows, and product usability. Observations and proposed improvements are documented separately in the assessment materials.
+### Code0 AI-Assisted Development Experience
+
+I used the Code0 VS Code extension during the development of DevTrack to explore the codebase, plan implementation tasks, and assist with application development and debugging.
+
+| Development activity | Code0 assistance | Verification and outcome |
+| --- | --- | --- |
+| Repository exploration | Reviewed the frontend and backend structure and identified relevant components. | Compared the suggested structure with the local repository files. |
+| Backend development | Assisted with Express API architecture, authentication, and MongoDB integration planning. | Reviewed the implemented routes, middleware, and configuration. |
+| Project and task management | Helped plan and implement project/task CRUD workflows. | Inspected the frontend and backend integration and documented remaining limitations. |
+| Frontend development | Assisted with React components, task views, and dashboard workflows. | Reviewed the resulting application structure and available build/lint results. |
+| Debugging and testing | Helped identify integration and configuration issues during development. | Distinguished passing checks from skipped database integration tests; no live AWS verification is claimed. |
+
+**Note:** Code0 assistance did not replace manual review. Test results and external-service integrations are reported only to the extent they were actually verified.
 
 | Document | Description |
 | --- | --- |
